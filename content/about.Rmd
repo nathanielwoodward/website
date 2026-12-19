@@ -5,6 +5,7 @@ postnavigation: false
 output:
   blogdown::html_page:
     toc: false
+draft: true
 ---
 
 <style type="text/css">
@@ -70,7 +71,7 @@ For some examples of my past work, see the [portfolio](/portfolio/) page.
 
 ### More about me
 
-<!--In both my teaching and my research, my guiding purpose is to improve lifetime learning outcomes---to create meaningful learning experiences that lead to durable, flexible knowledge; to show how enjoyable learning can be to motivate the pursuit of knowledge for its own sake; to help assemble the cognitive and metacognitive skillset needed for a life of independent inquiry.-->
+<!--In both my teaching and my research, my guiding purpose is to improve lifetime learning outcomes---to create meaningful learning experiences that lead to durable, flexible knowledge; to show how enjoyable learning can be to motivate the pursuit of knowledge for its own sake; to help assemble the cognitive and metacognitive skillset needed for a life of independent inquiry. -->
 
 I love learning[^5] and I *really* love learning about learning[^1]---the love of learning infuses my every moment with excitement and personal meaning. When you love learning, life is transformed from a *thing that happens to you* into a first-person *quest* for truth, beauty, and goodness: new experiences are mingled with old ones in the crucible of your imagination, producing ever-better mental models of reality, connecting previously unrelated ideas to form new patterns, new visions about the way things are... Once set aflame, this passion for personal truth is continually stoked by the small thrill of every realization and sustained by our profound need to bring order to ourselves and to the cosmos---the conviction that the universe will prove to make some final sense. A joy of learning suffuses life with meaning! It is the essence of education and the prerogative of every human being! We should all feel the tug of curiosity, the engulfing flow of discovery and problem-solving, the sheer awe of finally "getting it." Every little epiphany is worth its weight in gold: the final product of your every lesson-learned is far more what you know, it is who you are!
 
@@ -245,3 +246,5 @@ devote one’s life to the cause?
 * Should you devote your life to building an AI because you realize that a future AI will itself realize that you will have realized this but failed to act, therefore wittingly delaying the creation of a life-saving superintelligence and anticipating its wrath, and thus giving it every reason to retroactively punish you to correct the cosmic balance?  
 * Is our reality in fact a computer simulation carried out by some technologically advanced post-human civilization?  
 * ...  
+
+

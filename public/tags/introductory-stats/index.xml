@@ -6,11 +6,7 @@
     <description>Recent content in Introductory Stats on Nathaniel Woodward</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Aug 2017 00:00:00 +0000</lastBuildDate>
-    
-	<atom:link href="/tags/introductory-stats/index.xml" rel="self" type="application/rss+xml" />
-    
-    
+    <lastBuildDate>Wed, 23 Aug 2017 00:00:00 +0000</lastBuildDate><atom:link href="/tags/introductory-stats/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Basic Stats U Need #2: T-Test</title>
       <link>/posts/basic-stats-u-need-t-test/</link>

@@ -11,7 +11,7 @@
 <meta http-equiv="Cache-Control" content="public" />
 <!-- Enable responsiveness on mobile devices -->
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
-<meta name="generator" content="Hugo 0.60.1" />
+<meta name="generator" content="Hugo 0.107.0">
 
     
     
@@ -27,9 +27,10 @@
 <meta property="og:title" content="Miles and Miles!" />
 <meta property="og:description" content="This post considers the humble mile. You know, the unit of distance. 5,280 feet&hellip; 1,760 yards&hellip; 8 furlongs of 660 feet a piece&hellip; Have you ever thought about how nicely divisible our mile is? I have two principal goals in writing this post; they are, in order of ascending importance, (1) to talk about the history of the mile, and (2) to demonstrate an effective algorithm for finding all the factors of a number." />
 <meta property="og:type" content="article" />
-<meta property="og:url" content="/posts/miles-and-miles/" />
+<meta property="og:url" content="/posts/miles-and-miles/" /><meta property="article:section" content="posts" />
 <meta property="article:published_time" content="2014-06-17T00:00:00+00:00" />
 <meta property="article:modified_time" content="2014-06-17T00:00:00+00:00" /><meta property="og:site_name" content=" " />
+
 
 
     
@@ -44,7 +45,7 @@
 
 
 
-<link rel="stylesheet" href="/scss/hyde-hyde.43109490338b28cdd7a74845262efe59bf66fdc3530f5e818a66c9a579a79080.css" integrity="sha256-QxCUkDOLKM3Xp0hFJi7&#43;Wb9m/cNTD16BimbJpXmnkIA=">
+<link rel="stylesheet" href="/scss/hyde-hyde.67e7c4b184f7fd2d3e32fb4a1de4e27f2b2ad4de8203169061124338edb6fefe.css" integrity="sha256-Z&#43;fEsYT3/S0&#43;MvtKHeTifysq1N6CAxaQYRJDOO22/v4=">
 
 
 <link rel="stylesheet" href="/scss/print.8c61428a4ae8b36c028e9198876312a2de5a2b3c80bbbdcceb98d738691c4f6b.css" integrity="sha256-jGFCikros2wCjpGYh2MSot5aKzyAu73M65jXOGkcT2s=" media="print">
@@ -89,7 +90,7 @@
         
       
       <p class="site__description">
-      <a href="mailto:nathanielraley@gmail.com"> Nathaniel Woodward 
+      <a href="mailto:nathanielraley@gmail.com">
       </a></p>
     </div>
     <div class="collapsible-menu">
@@ -99,46 +100,12 @@
         <div>
 	<ul class="sidebar-nav">
 		 
-		 
-			 
-				<li>
-					<a href="/about/">
-						<span>About</span>
-					</a>
-				</li>
-			 
-		 
-			 
-				<li>
-					<a href="/portfolio/">
-						<span>Portfolio</span>
-					</a>
-				</li>
-			 
-		 
-			 
-				<li>
-					<a href="/teaching/">
-						<span>Teaching</span>
-					</a>
-				</li>
-			 
-		 
-			 
-				<li>
-					<a href="/resume.html">
-						<span>Vitae</span>
-					</a>
-				</li>
-			 
 		
 	</ul>
 </div>
 
         <br>
         <section class="social">
-	
-	<a href="https://twitter.com/Distributino" rel="me"><i class="fab fa-twitter fa-lg" aria-hidden="true"></i></a>
 	
 	
 	
@@ -150,15 +117,13 @@
 	
 	
 	
-	<a href="https://linkedin.com/in/nathanielraley" rel="me"><i class="fab fa-linkedin fa-lg" aria-hidden="true"></i></a>
+	<a href="https://linkedin.com/in/nathanielwoodward" rel="me"><i class="fab fa-linkedin fa-lg" aria-hidden="true"></i></a>
 	
 	
 	
 	
 	
 	
-	
-	<a href="https://last.fm/user/ramimba" rel="me"><i class="fab fa-lastfm fa-lg" aria-hidden="true"></i></a>
 	
 	
 	
@@ -170,7 +135,7 @@
     </div>
     
 <div class="copyright">
-  &copy; 2022  
+  &copy; 2026  
   
     <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>
   
@@ -209,9 +174,9 @@
   <div class="post">
     <p>This post considers the humble mile. You know, the unit of distance. 5,280 feet&hellip; 1,760 yards&hellip; 8 furlongs of 660 feet a piece&hellip; Have you ever thought about how nicely divisible our mile is? I have two principal goals in writing this post; they are, in order of ascending importance, (1) to talk about the history of the mile, and (2) to demonstrate an effective algorithm for finding all the factors of a number.</p>
 <!-- raw HTML omitted -->
-<p>The USA's ubiquitous distance measure dates back to 1593, during the reign of Queen Elizabeth I, where it was formalized by an English Act of Parliament. Sure, there were things called &ldquo;miles&rdquo; before then: the term originates from the Latin word <em>millia</em>, meaning &ldquo;thousand&rdquo;, and has cognates in many languages (e.g., Ger. <em>meile</em>, Dut. <em>mijl</em>, Old Eng./Swed./Nor. <em>mil</em>, Rus. <em>milha&hellip;</em>). This rich provenance comes from the fact that the Roman Empire used a unit of measured called the <em>mille passuum</em>, Latin for &ldquo;one thousand paces,&rdquo; which was equivalent to about 4851 modern feet.</p>
+<p>The USA&rsquo;s ubiquitous distance measure dates back to 1593, during the reign of Queen Elizabeth I, where it was formalized by an English Act of Parliament. Sure, there were things called &ldquo;miles&rdquo; before then: the term originates from the Latin word <em>millia</em>, meaning &ldquo;thousand&rdquo;, and has cognates in many languages (e.g., Ger. <em>meile</em>, Dut. <em>mijl</em>, Old Eng./Swed./Nor. <em>mil</em>, Rus. <em>milha&hellip;</em>). This rich provenance comes from the fact that the Roman Empire used a unit of measured called the <em>mille passuum</em>, Latin for &ldquo;one thousand paces,&rdquo; which was equivalent to about 4851 modern feet.</p>
 <p>Hilariously, the USA changed the definition of the yard in 1893 with the <a href="https://en.wikipedia.org/wiki/Mendenhall_Order">Mendenhall Order</a> to be based on metric standards instead of the customary English measurements. In 1834, when the UK Houses of Parliament were destroyed in a fire, the official &ldquo;yard&rdquo; and &ldquo;pound&rdquo; were torched withal, and the new copies made to replace them were unstable and kept changing sizes. Around the same time the <a href="https://en.wikipedia.org/wiki/International_Bureau_of_Weights_and_Measures">International Bureau of Weights and Measures</a> was established in France, recommending the highly stable and less arbitrary meter- and kilogram- standards. So in 1866, Congress passed a law which allowed (but did not require) the use of the metric system. Unfortunately, the definition of a yard was also changed, so that 1 yard = 3600/3937 (0.9144018288) meters, a change which differs from the international standard of 1 yard = 0.9144 meters by about 3.2 millimeters per mile. This may not sound like much&mdash;one international mile (1,609.344 km) is exactly 0.999998 of a US mile (1,609.347219 km)&mdash;but the accumulated differences can be significant.</p>
-<p>Anyway, enough of that. Let's factor! <code>$1 \ mile = 5280 \ feet$</code>. Remember factor trees?</p>
+<p>Anyway, enough of that. Let&rsquo;s factor! <code>$1 \ mile = 5280 \ feet$</code>. Remember factor trees?</p>
 <p>  5280<br>
     /  \<br>
   <strong>3</strong>   1760<br>
@@ -241,17 +206,17 @@
 <li>Products of 7 prime factors <code>$ (2^5\times3\times5), (2^5\times3\times11), (2^5\times5\times11), (2^4\times3\times5\times11)  \\ = 480, 1056, 1760, 2640 $</code></li>
 <li>Product of all prime factors <code>$ (2^5\times3\times5\times11)  \\= 5280  $</code></li>
 </ol>
-<p>&hellip; and don't forget 1!</p>
-<p>48 factors isn't bad at all, but in choosing the mile to have 5280 feet, it turns out we could've done better! In 1915, the mathematician <a href="https://en.wikipedia.org/wiki/Ramanujan">Ramanujan</a> formalized the concept of a <a href="https://en.wikipedia.org/wiki/Highly_composite_number">highly composite number </a>(HCN) as <em>a positive integer with more divisors than any smaller positive integer.</em> For example, if we had defined a mile to consist of <a href="https://en.wikipedia.org/wiki/5040_%28number%29">5,040</a> feet (a HCN), we would have 60 factors with 240 fewer feet. We would lose divisibility by 11, but we would gain divisibility by multiples of 7 and 9, perhaps more a more useful quality. Also, 5040 is a <a href="https://en.wikipedia.org/wiki/Factorial">factorial</a> (<code>$7! = 7\times6\times5\times4\times3\times2\times1 = 5040$</code>), equal to the number of unique permutations of four out of ten things, <code>${_{10} P _4} = \frac{10!}{6!}= 10\times 9\times8\times7=5040$</code>, a <a href="https://en.wikipedia.org/wiki/Superior_highly_composite_number">superior highly composite number</a>, and a <a href="https://en.wikipedia.org/wiki/Colossally_abundant_number">colossally abundant number</a>. The number 2,520 (it too has 48 factors) would've been a good choice as well. In fact, it is the smallest number divisible by all of the numbers 1-12 not including 11. Unfortunately, the smallest number that is divisible by all numbers 1-12 including 11 is <code>$11\times2520=27,750$</code>&hellip; not a very practical number for measurement purposes.</p>
-<p>So, all told, the mile is pretty good! It's divisible by 48 different numbers and it has some quirky history. 5040 is a much cooler number, but oh well: the USA should be adopting the metric system soon. In fact, according to the CIA Factbook, the US is <a href="https://www.cia.gov/library/publications/the-world-factbook/appendix/appendix-g.html">one of only three countries that has not adopted the metric system</a> as their official  system of weights and measures (<a href="https://en.wikipedia.org/wiki/Burma">Burma</a> and <a href="https://en.wikipedia.org/wiki/Liberia">Liberia</a> are the other two).<sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup></p>
-<section class="footnotes" role="doc-endnotes">
+<p>&hellip; and don&rsquo;t forget 1!</p>
+<p>48 factors isn&rsquo;t bad at all, but in choosing the mile to have 5280 feet, it turns out we could&rsquo;ve done better! In 1915, the mathematician <a href="https://en.wikipedia.org/wiki/Ramanujan">Ramanujan</a> formalized the concept of a <a href="https://en.wikipedia.org/wiki/Highly_composite_number">highly composite number </a>(HCN) as <em>a positive integer with more divisors than any smaller positive integer.</em> For example, if we had defined a mile to consist of <a href="https://en.wikipedia.org/wiki/5040_%28number%29">5,040</a> feet (a HCN), we would have 60 factors with 240 fewer feet. We would lose divisibility by 11, but we would gain divisibility by multiples of 7 and 9, perhaps more a more useful quality. Also, 5040 is a <a href="https://en.wikipedia.org/wiki/Factorial">factorial</a> (<code>$7! = 7\times6\times5\times4\times3\times2\times1 = 5040$</code>), equal to the number of unique permutations of four out of ten things, <code>${_{10} P _4} = \frac{10!}{6!}= 10\times 9\times8\times7=5040$</code>, a <a href="https://en.wikipedia.org/wiki/Superior_highly_composite_number">superior highly composite number</a>, and a <a href="https://en.wikipedia.org/wiki/Colossally_abundant_number">colossally abundant number</a>. The number 2,520 (it too has 48 factors) would&rsquo;ve been a good choice as well. In fact, it is the smallest number divisible by all of the numbers 1-12 not including 11. Unfortunately, the smallest number that is divisible by all numbers 1-12 including 11 is <code>$11\times2520=27,750$</code>&hellip; not a very practical number for measurement purposes.</p>
+<p>So, all told, the mile is pretty good! It&rsquo;s divisible by 48 different numbers and it has some quirky history. 5040 is a much cooler number, but oh well: the USA should be adopting the metric system soon. In fact, according to the CIA Factbook, the US is <a href="https://www.cia.gov/library/publications/the-world-factbook/appendix/appendix-g.html">one of only three countries that has not adopted the metric system</a> as their official  system of weights and measures (<a href="https://en.wikipedia.org/wiki/Burma">Burma</a> and <a href="https://en.wikipedia.org/wiki/Liberia">Liberia</a> are the other two).<sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup></p>
+<div class="footnotes" role="doc-endnotes">
 <hr>
 <ol>
-<li id="fn:1" role="doc-endnote">
-<p><a href="https://en.wikipedia.org/wiki/Metric_system_in_the_United_States#cite_note-World_Factbook-1">https://en.wikipedia.org/wiki/Metric_system_in_the_United_States#cite_note-World_Factbook-1</a><a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#8617;</a></p>
+<li id="fn:1">
+<p><a href="https://en.wikipedia.org/wiki/Metric_system_in_the_United_States#cite_note-World_Factbook-1">https://en.wikipedia.org/wiki/Metric_system_in_the_United_States#cite_note-World_Factbook-1</a>&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
 </li>
 </ol>
-</section>
+</div>
 
   </div>
   
@@ -290,16 +255,13 @@
 
 
     
-    
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.13.1/highlight.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.4.0/highlight.min.js"></script>
         
-    
     <script type="text/javascript">
         
         hljs.initHighlightingOnLoad();
     </script>
     
-
 
 
 

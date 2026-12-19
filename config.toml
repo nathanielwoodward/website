@@ -18,7 +18,7 @@ enableEmoji = true
 [params]
     author = "Nathaniel"
     title = " "
-    description = "Nathaniel Woodward"
+    description = ""
     authorimage = "/img/headshot_cropped_f2019.png"
     dateformat = "Jan 2, 2006"
     themeColor = "theme-base-09"
@@ -45,30 +45,30 @@ enableEmoji = true
 ## Social Accounts
 [params.social]
     github = "nathanielwoodward"
-    twitter = "Distributino"
-    lastfm = "ramimba"
+    #twitter = "Distributino"
+    #lastfm = "ramimba"
     linkedin = "nathanielwoodward"
-    genius = "anhinga"
+    #genius = "anhinga"
     # gravatar = "your-email@example.com"
 
 ## Main Menu
-[[menu.main]]
-    name = "About"
-    identifier = "about"
-    weight = 100
-    url = "/"
-[[menu.main]]
-    name = "Portfolio"
-    identifier = "portfolio"
-    weight = 300
-    url = "/portfolio/"
-[[menu.main]]
-    name = "Teaching"
-    identifier = "teaching"
-    weight = 400
-    url = "/teaching/"    
-[[menu.main]]
-    name = "Vitae"
-    identifier = "cv"
-    weight = 400
-    url = "/Resume.html"
+# [[menu.main]]
+#     name = "About"
+#     identifier = "about"
+#     weight = 100
+#     url = "/"
+# [[menu.main]]
+#     name = "Portfolio"
+#     identifier = "portfolio"
+#     weight = 300
+#     url = "/portfolio/"
+# [[menu.main]]
+#     name = "Teaching"
+#     identifier = "teaching"
+#     weight = 400
+#     url = "/teaching/"    
+# [[menu.main]]
+#     name = "Vitae"
+#     identifier = "cv"
+#     weight = 400
+#     url = "/Resume.html"# 
